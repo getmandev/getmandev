@@ -8,130 +8,128 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vasyl-doroshenko/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:vsldoroshenko@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
-- 🚀 Senior Full Stack Engineer with **5+ years of experience**.
-- 💻 Backend-focused developer with a strong frontend background.
-- ⚙️ Specialized in **Node.js, TypeScript, NestJS, and scalable backend architecture**.
-- 🌐 Experienced in building modern applications with React and Next.js.
-- ☁️ Working with AWS, Docker, Redis, and cloud-based infrastructure.
+I'm a Full Stack Engineer with **5+ years of experience** building web applications, backend services, and scalable software solutions.
+
+My primary focus is backend development, while maintaining strong frontend expertise and the ability to deliver complete end-to-end features.
+
+- 🚀 Experienced in designing and developing scalable backend architectures.
+- ⚙️ Specialized in Node.js, TypeScript, NestJS, and Express.
+- 🌐 Building modern web applications with React and Next.js.
+- 🗄️ Working with relational and NoSQL databases.
+- ☁️ Experienced with AWS, Docker, Redis, and cloud infrastructure.
 - 🤖 Interested in AI-powered applications and LLM integrations.
 - 📍 Based in Ukraine.
-- 📫 Reach me at **vsldoroshenko@gmail.com**.
+- 📫 Contact: **vsldoroshenko@gmail.com**
 
 ---
 
-### 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-**Languages**
+### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python" alt="Languages" />
 </p>
 
-**Frontend Development**
+### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,html,css" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,html,css" alt="Frontend technologies" />
 </p>
 
-**Backend Development**
+### Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi" />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi" alt="Backend technologies" />
 </p>
 
-**Databases & Caching**
+### Databases & Caching
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,redis,firebase" />
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,redis,firebase" alt="Databases" />
 </p>
 
-**Cloud & DevOps**
+### Cloud & DevOps
 
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux" />
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux" alt="Cloud and DevOps" />
 </p>
 
-**Other Technologies**
+### Additional Technologies
 
 <p>
-  <img src="https://img.shields.io/badge/REST%20API-005571?style=flat-square" />
-  <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" />
-  <img src="https://img.shields.io/badge/AI%20%26%20LLM-412991?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Microservices-2496ED?style=flat-square" />
+  <img src="https://img.shields.io/badge/REST%20APIs-005571?style=flat-square" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL" />
+  <img src="https://img.shields.io/badge/Microservices-2496ED?style=flat-square" alt="Microservices" />
+  <img src="https://img.shields.io/badge/AI%20%26%20LLM-412991?style=flat-square&logo=openai&logoColor=white" alt="AI and LLM" />
 </p>
 
 ---
 
-### 🚀 Featured Projects
+## 🚀 Featured Projects
 
-**📍 Location & Logistics Platform**
+### 📍 Location & Logistics Platform
 
-A platform for managing location-based operations, routes, users, and geographically distributed resources.
+A web platform designed to manage location-based operations, routes, users, and geographically distributed resources.
 
-- Backend architecture with NestJS.
-- RESTful and GraphQL API development.
-- Geospatial functionality with Google Maps and Mapbox.
-- PostgreSQL data modeling and Redis caching.
-- React and Next.js interactive interfaces.
-- AWS infrastructure and Docker.
+**Technologies:** NestJS, Node.js, TypeScript, React, Next.js, PostgreSQL, Redis, Google Maps, Mapbox, AWS, Docker.
 
-**🛒 E-Commerce & Order Management Platform**
+**Key contributions:**
+- Designed and developed backend architecture using NestJS.
+- Built RESTful and GraphQL APIs.
+- Implemented geospatial functionality and interactive maps.
+- Optimized database queries and API performance.
+- Integrated Redis caching for frequently accessed location data.
+- Implemented authentication and authorization.
+
+### 🛒 E-Commerce & Order Management Platform
 
 A platform for managing products, customers, orders, inventory, and administrative operations.
 
-- REST and GraphQL API development.
-- Product and order management.
-- React-based administrative dashboards.
-- PostgreSQL and MongoDB.
-- Authentication and role-based access control.
-- External service integrations.
+**Technologies:** Node.js, NestJS, TypeScript, React, PostgreSQL, MongoDB, Redis, Docker.
+
+**Key contributions:**
+- Developed backend services and REST/GraphQL APIs.
+- Implemented product and order management functionality.
+- Built administrative dashboards using React.
+- Designed database structures and optimized queries.
+- Implemented authentication and role-based access control.
+- Integrated external services and APIs.
 
 ---
 
-### 📊 GitHub Statistics
+## 💡 Areas of Interest
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"
-    height="165"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"
-    height="165"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"
-  />
-</p>
+- Backend Architecture & System Design
+- Scalable Applications
+- Microservices Architecture
+- API Design & Development
+- Database Optimization
+- Cloud Infrastructure
+- AI & LLM Integrations
+- Performance Optimization
 
 ---
 
-### 🤝 Let's Connect
+## 🤝 Let's Connect
 
 I'm always open to connecting with developers, discussing interesting technologies, and exploring opportunities to build great products together.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vasyl-doroshenko/">
-    LinkedIn
-  </a>
-  •
-  <a href="mailto:vsldoroshenko@gmail.com">
-    Email
-  </a>
+  <a href="https://www.linkedin.com/in/vasyl-doroshenko/">LinkedIn</a>
+  &nbsp; • &nbsp;
+  <a href="mailto:vsldoroshenko@gmail.com">Email</a>
 </p>
 
 <p align="center">
