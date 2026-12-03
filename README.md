@@ -1,61 +1,139 @@
-<h1 align="center">Hi there, I'm Vasyl Doroshenko 👋</h1>
-<h3 align="center">Software Developer · Building clean, reliable, and useful products</h3>
+
+<h1 align="center">Hi 👋, I'm Vasyl Doroshenko</h1>
+<h3 align="center">Senior Full Stack Engineer | Backend-Focused Developer</h3>
+
+<p align="center">
+  Building scalable applications, reliable backend systems, and modern web experiences.
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vasyl-doroshenko/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
   <a href="mailto:vsldoroshenko@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
 ---
 
-## 🚀 About Me
+### 👨‍💻 About Me
 
-- 💼 Software developer focused on building scalable and maintainable applications
-- 🌱 Always learning new technologies and improving my skills
-- 🤝 Open to collaboration on interesting projects
-- 📫 Reach me at **[vsldoroshenko@gmail.com](mailto:vsldoroshenko@gmail.com)**
+- 🚀 Senior Full Stack Engineer with **5+ years of experience**.
+- 💻 Backend-focused developer with a strong frontend background.
+- ⚙️ Specialized in **Node.js, TypeScript, NestJS, and scalable backend architecture**.
+- 🌐 Experienced in building modern applications with React and Next.js.
+- ☁️ Working with AWS, Docker, Redis, and cloud-based infrastructure.
+- 🤖 Interested in AI-powered applications and LLM integrations.
+- 📍 Based in Ukraine.
+- 📫 Reach me at **vsldoroshenko@gmail.com**.
 
 ---
 
-## 🛠️ Tech Stack
+### 🛠️ Tech Stack
 
 **Languages**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,python" />
+</p>
 
-**Frameworks & Libraries**
+**Frontend Development**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,html,css" />
+</p>
 
-**Databases & Tools**
+**Backend Development**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,fastapi" />
+</p>
+
+**Databases & Caching**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,redis,firebase" />
+</p>
+
+**Cloud & DevOps**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux" />
+</p>
+
+**Other Technologies**
+
+<p>
+  <img src="https://img.shields.io/badge/REST%20API-005571?style=flat-square" />
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI%20%26%20LLM-412991?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microservices-2496ED?style=flat-square" />
+</p>
 
 ---
 
-## 📫 Let's Connect
+### 🚀 Featured Projects
 
-I'm always happy to connect, talk tech, or discuss new opportunities.
+**📍 Location & Logistics Platform**
 
-- 💼 LinkedIn: [vasyl-doroshenko](https://www.linkedin.com/in/vasyl-doroshenko/)
-- ✉️ Email: [vsldoroshenko@gmail.com](mailto:vsldoroshenko@gmail.com)
+A platform for managing location-based operations, routes, users, and geographically distributed resources.
+
+- Backend architecture with NestJS.
+- RESTful and GraphQL API development.
+- Geospatial functionality with Google Maps and Mapbox.
+- PostgreSQL data modeling and Redis caching.
+- React and Next.js interactive interfaces.
+- AWS infrastructure and Docker.
+
+**🛒 E-Commerce & Order Management Platform**
+
+A platform for managing products, customers, orders, inventory, and administrative operations.
+
+- REST and GraphQL API development.
+- Product and order management.
+- React-based administrative dashboards.
+- PostgreSQL and MongoDB.
+- Authentication and role-based access control.
+- External service integrations.
 
 ---
+
+### 📊 GitHub Statistics
 
 <p align="center">
-  <i>Thanks for stopping by! ✨</i>
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"
+    height="165"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"
+    height="165"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"
+  />
+</p>
+
+---
+
+### 🤝 Let's Connect
+
+I'm always open to connecting with developers, discussing interesting technologies, and exploring opportunities to build great products together.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/vasyl-doroshenko/">
+    LinkedIn
+  </a>
+  •
+  <a href="mailto:vsldoroshenko@gmail.com">
+    Email
+  </a>
+</p>
+
+<p align="center">
+  <i>Thanks for visiting my profile! ⭐</i>
 </p>
